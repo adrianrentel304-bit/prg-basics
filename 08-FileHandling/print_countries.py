@@ -1,6 +1,9 @@
 ###
 # Reads from file, line by line
 #
-with open('countries.txt', 'r') as file:
+with open('123.txt', 'r') as file:
+    i=0
     for line in file:
-        print(line, end="")
+        
+        print(f'{i+1}. {line.strip()}')
+        i=i+1
